@@ -1,0 +1,1 @@
+Copyright © 2015 [Istiak](http://istiak.se/). All rights reserved
